@@ -1,0 +1,8 @@
+export function formatdate(date){
+    return date.toLocaleDateString('en-US',{
+        year:'numeric',
+        month:'short',
+        day:'numeric',
+    });
+
+}
